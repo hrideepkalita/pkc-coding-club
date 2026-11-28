@@ -23,6 +23,32 @@ npm run preview
 The build produces `dist/`. To publish on Freebuff Sites, use `sites_deploy`
 with `deploy.json`; its `worker/index.js` serves the built assets.
 
+## SEO
+
+Search and social metadata lives in the `<head>` of `index.html`: title,
+description, canonical URL, robots directives, Open Graph and Twitter card
+tags, and `EducationalOrganization` / `WebSite` JSON-LD. The static `public/`
+files are copied verbatim by Vite:
+
+- `public/og-image.png` — 1200×630 social card (regenerate with `tools/make-og.cjs`)
+- `public/sitemap.xml`
+- `public/robots.txt`
+
+**One thing to change when you get a domain:** the site currently claims
+`https://code-kamrup.vercel.app`. Replace that origin in `index.html`
+(canonical, `og:url`, `og:image`, `twitter:image`, JSON-LD `@id`s),
+`public/sitemap.xml` and `public/robots.txt`.
+
+### Regenerating the social card
+
+The card is an SVG rendered to PNG, so the text stays sharp and no browser
+is involved:
+
+```sh
+npm install --prefix /tmp/oggen sharp
+OG_SHARP="$(cygpath -m /tmp/oggen/node_modules/sharp)" node tools/make-og.cjs
+```
+
 ## Deploy to Vercel
 
 This project is ready for Vercel as a static Vite site (`vercel.json`):
