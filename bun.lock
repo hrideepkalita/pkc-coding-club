@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "blank-website",
+      "name": "pkc-coding-club",
       "devDependencies": {
         "vite": "^8.3.0",
       },

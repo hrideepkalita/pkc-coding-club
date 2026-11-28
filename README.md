@@ -1,4 +1,4 @@
-# Code Kamrup — Coding Club website
+# PKC Coding Club — website
 
 Official website for the coding club of the Department of Computer Science,
 Pub Kamrup College, Baihata Chariali. A static HTML, CSS and JavaScript page
@@ -35,7 +35,7 @@ files are copied verbatim by Vite:
 - `public/robots.txt`
 
 **One thing to change when you get a domain:** the site currently claims
-`https://code-kamrup.vercel.app`. Replace that origin in `index.html`
+`https://pkc-coding-club.vercel.app`. Replace that origin in `index.html`
 (canonical, `og:url`, `og:image`, `twitter:image`, JSON-LD `@id`s),
 `public/sitemap.xml` and `public/robots.txt`.
 
@@ -77,6 +77,7 @@ npx vercel --prod # production deployment
 ## Placeholders to replace with real details
 
 - Email address `codingclub@pkc.ac.in` (join form + footer).
-- The club name "Code Kamrup" and all event dates, project entries, team
+- All event dates, project entries, team
+  roles and the four numbers in the stats band.
   roles and the four numbers in the stats band.
 - Session day/time ("Every Saturday, 2:00 PM") and venue.

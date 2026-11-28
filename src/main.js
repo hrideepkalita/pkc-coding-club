@@ -139,7 +139,7 @@ if (form) {
       '',
       message ? `Message: ${message}` : 'No message.',
       '',
-      'Sent from the Code Kamrup website.',
+      'Sent from the PKC Coding Club website.',
     ].join('\n')
 
     const mailto = `mailto:codingclub@pkc.ac.in?subject=${encodeURIComponent(

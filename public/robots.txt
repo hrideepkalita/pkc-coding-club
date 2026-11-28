@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://code-kamrup.vercel.app/sitemap.xml
+Sitemap: https://pkc-coding-club.vercel.app/sitemap.xml

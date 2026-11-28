@@ -110,7 +110,7 @@ async function main() {
   ${logoSvg}
 
   <!-- headline -->
-  <text x="76" y="300" font-family="${SANS}" font-size="88" font-weight="700" letter-spacing="-4" fill="${INK}">Code <tspan fill="${LIME}">Kamrup</tspan></text>
+  <text x="76" y="300" font-family="${SANS}" font-size="74" font-weight="700" letter-spacing="-3" fill="${INK}">PKC <tspan fill="${LIME}">Coding Club</tspan></text>
 
   <text font-family="${SANS}" font-size="24" fill="${MUTED}" letter-spacing="0">
     <tspan x="78" y="366">The coding club of the <tspan font-weight="700" fill="${INK}">Department of Computer Science</tspan>,</tspan>
