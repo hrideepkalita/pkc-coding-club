@@ -74,10 +74,27 @@ npx vercel --prod # production deployment
 - `src/main.js` — mobile nav, scroll reveal, counters, active nav link and the
   membership form (opens the visitor's email app with the details filled in).
 
-## Placeholders to replace with real details
+## College details used
 
-- Email address `codingclub@pkc.ac.in` (join form + footer).
-- All event dates, project entries, team
-  roles and the four numbers in the stats band.
-  roles and the four numbers in the stats band.
-- Session day/time ("Every Saturday, 2:00 PM") and venue.
+Taken from Pub Kamrup College's own site and published college records:
+
+- Established 1972, at Baihata Chariali, Kamrup, Assam 781381
+- Affiliated to Gauhati University; NAAC accredited
+- Arts, Science and Vocational streams (including computer application)
+- College site: <https://www.pubkamrupcollege.co.in>
+- Contact: `principal@pubkamrupcollege.org`, +91 86383 75658
+
+## Still to confirm with the club
+
+The college facts above are real, but nothing here should be invented, so a few
+club-specific items stay deliberately general:
+
+- Contact address for membership mail. The join form and footer currently use
+the college office address above; switch them to a club or department address if
+there is one (search `principal@pubkamrupcollege.org` in `index.html` and
+`src/main.js`).
+- Session day and time — the site says "weekly during the session" and points to
+the department notice board.
+- Event dates for the four session types in the Sessions section.
+- Core team names and posts.
+- Project briefs are described as briefs, not as shipped projects.

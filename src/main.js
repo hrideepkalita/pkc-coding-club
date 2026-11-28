@@ -142,7 +142,7 @@ if (form) {
       'Sent from the PKC Coding Club website.',
     ].join('\n')
 
-    const mailto = `mailto:codingclub@pkc.ac.in?subject=${encodeURIComponent(
+    const mailto = `mailto:principal@pubkamrupcollege.org?subject=${encodeURIComponent(
       `Club membership — ${name}`,
     )}&body=${encodeURIComponent(body)}`
 
