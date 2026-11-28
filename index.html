@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code Kamrup — Coding Club, Dept. of Computer Science | Pub Kamrup College</title>
+    <meta
+      name="description"
+      content="Code Kamrup is the student coding club of the Department of Computer Science, Pub Kamrup College, Baihata Chariali. Workshops, hackathons, open-source projects and peer learning for every student who wants to build."
+    />
+    <meta name="theme-color" content="#08090d" />
+    <link rel="icon" type="image/webp" href="/logo.webp" />
+    <link rel="apple-touch-icon" href="/logo.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="ticker">
+        <div class="wrap ticker-inner">
+          <span class="ticker-pill">Session 2026–27</span>
+          <span class="ticker-text"
+            >Registrations are open — join the next orientation session.</span
+          >
+          <a class="ticker-link" href="#join">Join now <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="wrap nav-wrap">
+        <a class="brand" href="#top" aria-label="Code Kamrup home">
+          <img
+            class="brand-logo"
+            src="/logo.webp"
+            alt="Pub Kamrup College emblem"
+            width="40"
+            height="40"
+          />
+          <span class="brand-text">
+            <strong>Code Kamrup</strong>
+            <small>CS Dept · Pub Kamrup College</small>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="sr-only">Menu</span>
+        </button>
+
+        <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#activities">Activities</a>
+          <a href="#events">Events</a>
+          <a href="#projects">Projects</a>
+          <a href="#team">Team</a>
+          <a class="nav-cta" href="#join">Join the club</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" id="top">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="pulse" aria-hidden="true"></span>
+              Department of Computer Science · Pub Kamrup College
+            </p>
+            <h1>
+              Where students<br />
+              learn to <span class="hl">build</span> software.
+            </h1>
+            <p class="lede">
+              Code Kamrup is the coding club of the Computer Science Department at
+              Pub Kamrup College, Baihata Chariali. We run workshops, hackathons and
+              open-source projects — and we make sure every member ships something real.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#join">Become a member</a>
+              <a class="btn btn-ghost" href="#events">See upcoming events</a>
+            </div>
+            <dl class="hero-facts">
+              <div>
+                <dt>Meets</dt>
+                <dd>Every Saturday, 2:00 PM</dd>
+              </div>
+              <div>
+                <dt>Venue</dt>
+                <dd>Computer Lab, CS Department</dd>
+              </div>
+              <div>
+                <dt>Open to</dt>
+                <dd>All departments, all semesters</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-visual">
+            <div class="code-window" aria-hidden="true">
+              <div class="code-bar">
+                <span class="dot dot-r"></span>
+                <span class="dot dot-y"></span>
+                <span class="dot dot-g"></span>
+                <span class="code-file">club.config.js</span>
+              </div>
+              <pre class="code"><code><span class="c-key">const</span> <span class="c-var">club</span> <span class="c-op">=</span> {
+  <span class="c-prop">name</span>: <span class="c-str">"Code Kamrup"</span>,
+  <span class="c-prop">dept</span>: <span class="c-str">"Computer Science"</span>,
+  <span class="c-prop">college</span>: <span class="c-str">"Pub Kamrup College"</span>,
+  <span class="c-prop">place</span>: <span class="c-str">"Baihata Chariali"</span>,
+  <span class="c-prop">stack</span>: [<span class="c-str">"Web"</span>, <span class="c-str">"AI"</span>, <span class="c-str">"DSA"</span>],
+  <span class="c-prop">openToEveryone</span>: <span class="c-bool">true</span>,
+};
+
+<span class="c-key">export default</span> <span class="c-fn">startBuilding</span>(club);<span class="caret"></span></code></pre>
+            </div>
+            <div class="hero-chip">
+              <span class="chip-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Beginner friendly</strong>
+                <span>No prior coding needed to start</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MARQUEE -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span><b>$</b> git commit -m "ship it"</span><i>◆</i>
+          <span><b>$</b> npm run dev</span><i>◆</i>
+          <span><b>&gt;</b> console.log("hello, world")</span><i>◆</i>
+          <span><b>$</b> python train.py --epochs 20</span><i>◆</i>
+          <span><b>&gt;</b> print("Axomiya NLP")</span><i>◆</i>
+          <span><b>$</b> flutter run</span><i>◆</i>
+          <span><b>&gt;</b> while(alive) { learn(); build(); }</span><i>◆</i>
+          <span><b>$</b> git commit -m "ship it"</span><i>◆</i>
+          <span><b>$</b> npm run dev</span><i>◆</i>
+          <span><b>&gt;</b> console.log("hello, world")</span><i>◆</i>
+          <span><b>$</b> python train.py --epochs 20</span><i>◆</i>
+          <span><b>&gt;</b> print("Axomiya NLP")</span><i>◆</i>
+          <span><b>$</b> flutter run</span><i>◆</i>
+          <span><b>&gt;</b> while(alive) { learn(); build(); }</span><i>◆</i>
+        </div>
+      </div>
+
+      <!-- STATS -->
+      <section class="stats-band" aria-label="Club at a glance">
+        <div class="wrap stats-grid">
+          <div class="stat">
+            <span class="stat-num" data-count="120">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Active members</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="30">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Workshops a year</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="14">0</span>
+            <span class="stat-label">Student projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="4">0</span>
+            <span class="stat-label">Hackathons hosted</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section" id="about">
+        <div class="wrap about-grid">
+          <div class="reveal">
+            <p class="eyebrow"><span class="cm">//</span> 01 — About the club</p>
+            <h2>A department club run by students, for students.</h2>
+          </div>
+          <div class="about-body reveal">
+            <p>
+              Code Kamrup was started by students of the Department of Computer
+              Science to close the gap between the syllabus and the way software is
+              actually made. Everything we do is peer-led: seniors teach juniors,
+              friends pair on projects, and nobody is handed a certificate for
+              sitting still.
+            </p>
+            <p>
+              We meet in the department's computer lab through the session, work in
+              small teams, and end every semester with something to show — a website,
+              a working app, a solved problem set or a finished hackathon demo.
+            </p>
+            <ul class="tick-list">
+              <li>Hands-on sessions instead of lectures</li>
+              <li>Mentored beginner track for first years</li>
+              <li>Team projects with a public demo day</li>
+              <li>Guidance for internships and coding rounds</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACTIVITIES -->
+      <section class="section section-tint" id="activities">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow"><span class="cm">//</span> 02 — What we do</p>
+            <h2>Six things we do every session.</h2>
+            <p class="section-sub">
+              Pick the track that interests you, or try all of them. Sessions are
+              open to members from any semester.
+            </p>
+          </div>
+
+          <div class="card-grid">
+            <article class="card reveal">
+              <span class="card-icon" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Weekly coding sessions</h3>
+              <p>
+                Two hours every Saturday: a short concept talk, then guided practice
+                on the lab machines while mentors move around.
+              </p>
+            </article>
+            <article class="card reveal">
+              <span class="card-icon" aria-hidden="true">⚑</span>
+              <h3>Hackathons</h3>
+              <p>
+                In-house 24-hour build nights along with teams for inter-college and
+                online hackathons across Assam.
+              </p>
+            </article>
+            <article class="card reveal">
+              <span class="card-icon" aria-hidden="true">{ }</span>
+              <h3>Open source</h3>
+              <p>
+                Learn Git properly, make your first pull request, and contribute to
+                club projects that stay live after you graduate.
+              </p>
+            </article>
+            <article class="card reveal">
+              <span class="card-icon" aria-hidden="true">◎</span>
+              <h3>DSA &amp; contests</h3>
+              <p>
+                Weekly problem sets, doubt-clearing on data structures, and mock
+                contests to prepare for coding rounds.
+              </p>
+            </article>
+            <article class="card reveal">
+              <span class="card-icon" aria-hidden="true">✦</span>
+              <h3>AI &amp; emerging tech</h3>
+              <p>
+                Reading groups on machine learning, Python notebooks and small
+                experiments students can run on their own laptops.
+              </p>
+            </article>
+            <article class="card reveal">
+              <span class="card-icon" aria-hidden="true">↗</span>
+              <h3>Career prep</h3>
+              <p>
+                Resume and portfolio reviews, mock interviews with alumni, and a
+                shared board of internships worth applying to.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRACKS -->
+      <section class="section" id="tracks">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow"><span class="cm">//</span> 03 — Learning tracks</p>
+            <h2>Choose a path. Change it whenever.</h2>
+          </div>
+          <div class="track-list">
+            <div class="track reveal">
+              <span class="track-num">01</span>
+              <div class="track-main">
+                <h3>Web Development</h3>
+                <p>HTML, CSS and JavaScript, then React and APIs. Ends with a personal site you host yourself.</p>
+              </div>
+              <span class="tag">Beginner friendly</span>
+            </div>
+            <div class="track reveal">
+              <span class="track-num">02</span>
+              <div class="track-main">
+                <h3>Data Structures &amp; Algorithms</h3>
+                <p>Arrays to graphs in C++ or Python, with weekly contests and a shared solutions repository.</p>
+              </div>
+              <span class="tag">Contest prep</span>
+            </div>
+            <div class="track reveal">
+              <span class="track-num">03</span>
+              <div class="track-main">
+                <h3>Python &amp; AI/ML</h3>
+                <p>Python fundamentals, data handling with pandas and small models you can train in the lab.</p>
+              </div>
+              <span class="tag">Project based</span>
+            </div>
+            <div class="track reveal">
+              <span class="track-num">04</span>
+              <div class="track-main">
+                <h3>Cybersecurity</h3>
+                <p>Networking basics, Linux, CTF practice and ethical hacking fundamentals in a safe lab setup.</p>
+              </div>
+              <span class="tag">CTF</span>
+            </div>
+            <div class="track reveal">
+              <span class="track-num">05</span>
+              <div class="track-main">
+                <h3>App Development</h3>
+                <p>Build and test Android apps with Flutter or React Native, from first screen to play-store ready.</p>
+              </div>
+              <span class="tag">Mobile</span>
+            </div>
+            <div class="track reveal">
+              <span class="track-num">06</span>
+              <div class="track-main">
+                <h3>Design &amp; Documentation</h3>
+                <p>Interfaces, posters and write-ups. Half of shipping software is explaining it clearly.</p>
+              </div>
+              <span class="tag">Creative</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EVENTS -->
+      <section class="section section-tint" id="events">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow"><span class="cm">//</span> 04 — Events</p>
+            <h2>What's coming up.</h2>
+            <p class="section-sub">All sessions are held in the CS Department computer lab unless noted otherwise.</p>
+          </div>
+
+          <div class="event-list">
+            <article class="event reveal">
+              <div class="event-date">
+                <span class="event-day">06</span>
+                <span class="event-mon">Dec 2026</span>
+              </div>
+              <div class="event-body">
+                <h3>Intro to Web Development — Bootcamp Day 1</h3>
+                <p>HTML, CSS and your first deployed page. Bring a laptop if you have one; lab machines are available.</p>
+                <div class="event-meta">
+                  <span>2:00 PM – 5:00 PM</span>
+                  <span>Computer Lab</span>
+                  <span class="badge">Beginner</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event reveal">
+              <div class="event-date">
+                <span class="event-day">10</span>
+                <span class="event-mon">Jan 2027</span>
+              </div>
+              <div class="event-body">
+                <h3>Winter Hack Night</h3>
+                <p>A 24-hour overnight build with mentors, midnight snacks and a demo session in the morning. Teams of three.</p>
+                <div class="event-meta">
+                  <span>10:00 AM – 10:00 AM</span>
+                  <span>Seminar Hall</span>
+                  <span class="badge badge-accent">Flagship</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event reveal">
+              <div class="event-date">
+                <span class="event-day">24</span>
+                <span class="event-mon">Jan 2027</span>
+              </div>
+              <div class="event-body">
+                <h3>Git &amp; GitHub Clinic</h3>
+                <p>Branches, pull requests and fixing the mess you made. Bring your repository errors — we will sit with you until they are gone.</p>
+                <div class="event-meta">
+                  <span>2:00 PM – 4:30 PM</span>
+                  <span>Computer Lab</span>
+                  <span class="badge">All levels</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event reveal">
+              <div class="event-date">
+                <span class="event-day">14</span>
+                <span class="event-mon">Feb 2027</span>
+              </div>
+              <div class="event-body">
+                <h3>Code Kamrup Sprint — Intra-College Contest</h3>
+                <p>Three hours, six problems, individual ranking. Top performers get mentorship for inter-college contests.</p>
+                <div class="event-meta">
+                  <span>11:00 AM – 2:00 PM</span>
+                  <span>Computer Lab</span>
+                  <span class="badge">Contest</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="past-events reveal">
+            <h3 class="past-title">From earlier sessions</h3>
+            <ul>
+              <li><span>Sep 2026</span> Orientation &amp; first-lines-of-code evening</li>
+              <li><span>Aug 2026</span> Python for beginners — four-part series</li>
+              <li><span>Jun 2026</span> Portfolio clinic for final-year students</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section" id="projects">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow"><span class="cm">//</span> 05 — Student projects</p>
+            <h2>Built by members, used by the college.</h2>
+            <p class="section-sub">
+              Every project below started in a club session. Members keep pushing to
+              these repositories after the semester ends.
+            </p>
+          </div>
+
+          <div class="project-grid">
+            <article class="project reveal">
+              <div class="project-top">
+                <span class="project-badge">Web app</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3>Library Book Finder</h3>
+              <p>A searchable catalogue of the college library collection with availability status, built with a small Node backend.</p>
+              <div class="chips"><span>JavaScript</span><span>Node.js</span><span>SQLite</span></div>
+            </article>
+
+            <article class="project reveal">
+              <div class="project-top">
+                <span class="project-badge">Mobile</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3>Bus Route Companion</h3>
+              <p>Timetables and route details for students travelling in from Baihata Chariali and nearby villages. Works offline.</p>
+              <div class="chips"><span>Flutter</span><span>Dart</span></div>
+            </article>
+
+            <article class="project reveal">
+              <div class="project-top">
+                <span class="project-badge">ML</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3>Attendance Face Check</h3>
+              <p>An experimental classroom attendance helper using OpenCV, run entirely on lab machines with student consent.</p>
+              <div class="chips"><span>Python</span><span>OpenCV</span></div>
+            </article>
+
+            <article class="project reveal">
+              <div class="project-top">
+                <span class="project-badge">Assamese NLP</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3>Axomiya Spellcheck</h3>
+              <p>A starter spell-checker and corpus for Assamese text, built as a hackathon project and continued by the reading group.</p>
+              <div class="chips"><span>Python</span><span>NLP</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TEAM -->
+      <section class="section section-tint" id="team">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow"><span class="cm">//</span> 06 — Core team</p>
+            <h2>The people behind the sessions.</h2>
+            <p class="section-sub">
+              The core team is elected each session from active members, with a faculty
+              coordinator from the department.
+            </p>
+          </div>
+
+          <div class="team-grid">
+            <article class="member reveal">
+              <span class="avatar" aria-hidden="true">FC</span>
+              <h3>Faculty Coordinator</h3>
+              <p class="role">Department of Computer Science</p>
+              <p class="member-note">Guides the club, approves lab access and connects us with the department.</p>
+            </article>
+            <article class="member reveal">
+              <span class="avatar" aria-hidden="true">PR</span>
+              <h3>President</h3>
+              <p class="role">Student lead</p>
+              <p class="member-note">Sets the session calendar and runs the weekly sessions.</p>
+            </article>
+            <article class="member reveal">
+              <span class="avatar" aria-hidden="true">VP</span>
+              <h3>Vice President</h3>
+              <p class="role">Student lead</p>
+              <p class="member-note">Coordinates teams, budgets and inter-college events.</p>
+            </article>
+            <article class="member reveal">
+              <span class="avatar" aria-hidden="true">TL</span>
+              <h3>Technical Lead</h3>
+              <p class="role">Projects &amp; open source</p>
+              <p class="member-note">Maintains club repositories and mentors project teams.</p>
+            </article>
+            <article class="member reveal">
+              <span class="avatar" aria-hidden="true">DL</span>
+              <h3>Design Lead</h3>
+              <p class="role">Design &amp; outreach</p>
+              <p class="member-note">Handles posters, the website and event branding.</p>
+            </article>
+            <article class="member reveal">
+              <span class="avatar" aria-hidden="true">EL</span>
+              <h3>Events Lead</h3>
+              <p class="role">Events &amp; logistics</p>
+              <p class="member-note">Books the hall, wrangles the schedule and keeps hack nights running.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- JOIN -->
+      <section class="section join-section" id="join">
+        <div class="wrap join-grid">
+          <div class="join-copy reveal">
+            <p class="eyebrow"><span class="cm">//</span> 07 — Join</p>
+            <h2>No experience required. Curiosity is enough.</h2>
+            <p class="lede">
+              Membership is free for students of Pub Kamrup College. Fill the form and
+              the core team will add you to the group and share the session schedule.
+            </p>
+            <ol class="steps">
+              <li>
+                <span class="step-num">1</span>
+                <div>
+                  <strong>Send the form</strong>
+                  <p>Two minutes, no fees. Tell us what you want to learn.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div>
+                  <strong>Come to a Saturday session</strong>
+                  <p>Sit in on any session before deciding — nobody will ask you to present anything.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div>
+                  <strong>Pick a track and a team</strong>
+                  <p>Join a learning track and a small project team by the third week.</p>
+                </div>
+              </li>
+            </ol>
+            <p class="join-alt">
+              Prefer to talk first? Write to
+              <a href="mailto:codingclub@pkc.ac.in">codingclub@pkc.ac.in</a>
+              or visit the department office.
+            </p>
+          </div>
+
+          <div class="join-card reveal">
+            <h3>Membership form</h3>
+            <form id="join-form" novalidate>
+              <div class="field">
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required placeholder="e.g. Ananya Das" />
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="course">Course</label>
+                  <select id="course" name="course" required>
+                    <option value="">Select</option>
+                    <option>B.Sc. Computer Science</option>
+                    <option>B.C.A.</option>
+                    <option>B.A. / B.Com.</option>
+                    <option>H.S. (Science)</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="semester">Semester</label>
+                  <select id="semester" name="semester" required>
+                    <option value="">Select</option>
+                    <option>1st</option>
+                    <option>2nd</option>
+                    <option>3rd</option>
+                    <option>4th</option>
+                    <option>5th</option>
+                    <option>6th</option>
+                  </select>
+                </div>
+              </div>
+              <fieldset class="field interests">
+                <legend>Interested in</legend>
+                <label><input type="checkbox" name="interest" value="Web development" /> Web development</label>
+                <label><input type="checkbox" name="interest" value="DSA" /> DSA &amp; contests</label>
+                <label><input type="checkbox" name="interest" value="AI/ML" /> AI &amp; ML</label>
+                <label><input type="checkbox" name="interest" value="Cybersecurity" /> Cybersecurity</label>
+                <label><input type="checkbox" name="interest" value="App development" /> App development</label>
+                <label><input type="checkbox" name="interest" value="Design" /> Design</label>
+              </fieldset>
+              <div class="field">
+                <label for="message">Anything you want to build? <span class="optional">(optional)</span></label>
+                <textarea id="message" name="message" rows="3" placeholder="A project idea, a problem you keep hitting, or nothing at all."></textarea>
+              </div>
+              <button class="btn btn-primary btn-block" type="submit">Send application</button>
+              <p class="form-note" id="form-note" role="status">
+                This opens your email app with the details filled in.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="wrap faq-wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow"><span class="cm">//</span> 08 — Questions</p>
+            <h2>Before you ask.</h2>
+          </div>
+          <div class="faq-list reveal">
+            <details>
+              <summary>Do I need my own laptop?</summary>
+              <p>No. The department computer lab is available during sessions. If you have a laptop, bring it — you will get more done, and we will help you set it up.</p>
+            </details>
+            <details>
+              <summary>I have never written code. Is that okay?</summary>
+              <p>That is exactly who the beginner track is for. Most new members join with no experience, and the first month assumes nothing.</p>
+            </details>
+            <details>
+              <summary>Is there a membership fee?</summary>
+              <p>No. Club membership is free. For outside hackathons or trips, any cost is announced well in advance and is optional.</p>
+            </details>
+            <details>
+              <summary>Can students from other departments join?</summary>
+              <p>Yes. Sessions are open to any student of Pub Kamrup College who wants to learn. Only the elected core-team posts are reserved for CS department students.</p>
+            </details>
+            <details>
+              <summary>How much time does it take?</summary>
+              <p>One two-hour session a week, plus whatever you choose to put into your project team. Nobody is penalised for missing a week during exams.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <img
+            class="brand-logo brand-logo-lg"
+            src="/logo.webp"
+            alt="Pub Kamrup College emblem"
+            width="46"
+            height="46"
+          />
+          <div>
+            <strong>Code Kamrup</strong>
+            <p>Coding Club · Department of Computer Science</p>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>The college</h4>
+          <p>Pub Kamrup College<br />Baihata Chariali, Kamrup<br />Assam 781381, India</p>
+        </div>
+        <div class="footer-col">
+          <h4>Get in touch</h4>
+          <p><a href="mailto:codingclub@pkc.ac.in">codingclub@pkc.ac.in</a></p>
+          <p>Saturdays, 2:00 PM<br />CS Department Computer Lab</p>
+        </div>
+        <div class="footer-col">
+          <h4>Jump to</h4>
+          <p>
+            <a href="#about">About</a><br />
+            <a href="#events">Events</a><br />
+            <a href="#projects">Projects</a><br />
+            <a href="#join">Join</a>
+          </p>
+        </div>
+      </div>
+      <div class="wrap footer-bottom">
+        <span>© <span id="year">2026</span> Code Kamrup · Pub Kamrup College</span>
+        <span>Made by students, for students.</span>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
