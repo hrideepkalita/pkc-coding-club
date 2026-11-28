@@ -39,6 +39,21 @@ files are copied verbatim by Vite:
 (canonical, `og:url`, `og:image`, `twitter:image`, JSON-LD `@id`s),
 `public/sitemap.xml` and `public/robots.txt`.
 
+### Logo assets
+
+The club mark (a lime brain-and-circuit glyph) is stored as
+`public/logo.webp` and `public/logo.png`, both 512×512 with a transparent
+background so it sits on the dark nav, footer, favicon and social card.
+Re-generate them from a source image with:
+
+```sh
+OG_SHARP="$(cygpath -m /tmp/oggen/node_modules/sharp)" \
+  node tools/make-logo.cjs path/to/mark.png
+```
+
+The script trims the black background, converts it to transparency and pads the
+square, so any flat-colour source works.
+
 ### Regenerating the social card
 
 The card is an SVG rendered to PNG, so the text stays sharp and no browser

@@ -82,10 +82,10 @@ const codeLines = code
   .join('')
 
 async function main() {
-  // librsvg cannot read webp reliably, so inline the crest as a PNG data URI.
+  // librsvg cannot read webp reliably, so inline the club mark as a PNG data URI.
   const logoPng = await sharp(logoPath).png().toBuffer()
   const logoHref = `data:image/png;base64,${logoPng.toString('base64')}`
-  const logoSvg = `<image href="${logoHref}" x="80" y="58" width="92" height="92" preserveAspectRatio="xMidYMid meet"/>`
+  const logoSvg = `<image href="${logoHref}" x="78" y="56" width="96" height="96" preserveAspectRatio="xMidYMid meet"/>`
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
@@ -103,10 +103,10 @@ async function main() {
   <g clip-path="url(#gridClip)" opacity="0.9">${grid}</g>
   <circle cx="1120" cy="150" r="520" fill="url(#glow)"/>
 
-  <!-- crest -->
-  <circle cx="126" cy="104" r="52" fill="#ffffff"/>
-  <circle cx="126" cy="104" r="52" fill="none" stroke="#ffffff" stroke-opacity="0.35"/>
-  <circle cx="126" cy="104" r="59" fill="none" stroke="${LIME}" stroke-opacity="0.18" stroke-width="6"/>
+  <!-- club mark -->
+  <circle cx="126" cy="104" r="56" fill="${LIME}" fill-opacity="0.07"/>
+  <circle cx="126" cy="104" r="56" fill="none" stroke="${LIME}" stroke-opacity="0.28"/>
+  <circle cx="126" cy="104" r="64" fill="none" stroke="${LIME}" stroke-opacity="0.1" stroke-width="2"/>
   ${logoSvg}
 
   <!-- headline -->
